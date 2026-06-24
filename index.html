@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixel Party</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Chelsea+Market&family=Cormorant+Garamond:wght@500;600;700&family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600;700&family=Special+Elite&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="edition-bar">
+        <span>Tuesday, June 2, 2026</span>
+        <span>Arcade Activity Page</span>
+        <span>Issue No. 10</span>
+      </div>
+      <nav class="topbar">
+        <div class="brand">
+          <span class="brand-mark">PP</span>
+          <div>
+            <p class="eyebrow">Weekend Browser Supplement</p>
+            <h1>Pixel Party</h1>
+          </div>
+        </div>
+        <a class="ghost-button" href="#games">Play The Puzzles</a>
+      </nav>
+
+      <div class="hero-grid">
+        <section class="hero-copy">
+          <p class="hero-banner">Printable Vibe / Fast Rounds / No Setup Required</p>
+          <p class="pill">Main Feature</p>
+          <h2>Ten classic browser games, arranged like a kids newspaper puzzle page.</h2>
+          <p class="lede">
+            Pixel Party is a compact arcade for quick matches. Every game opens instantly in the browser, the interface stays direct,
+            and the collection is arranged for side-by-side play, same-screen rivalry, and fast rematches without clutter.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#games">Browse 10 Games</a>
+            <button class="secondary-button" data-open-game="ticTacToe">Start Tic-Tac-Toe</button>
+          </div>
+        </section>
+
+        <aside class="hero-panel">
+          <h3>Page Notes</h3>
+          <ul class="feature-list">
+            <li>10 built-in classics</li>
+            <li>Fast local multiplayer rounds</li>
+            <li>Playable on desktop and mobile</li>
+            <li>Designed for simple side-by-side play</li>
+          </ul>
+          <div class="status-card">
+            <p class="status-label">Featured Activity</p>
+            <p class="status-value">Friendly Versus</p>
+            <p class="status-copy">Open the same title on two computers and race, compare, or trade turns like a worksheet challenge.</p>
+          </div>
+        </aside>
+      </div>
+    </header>
+
+    <main>
+      <section class="section news-strip">
+        <p><span class="news-label">Today</span> One page. Ten games. Quick rounds. Same-screen rivalry.</p>
+        <p><span class="news-label">Update</span> Snake Duel now respects arrow keys in 2 Players mode without scrolling the page.</p>
+      </section>
+
+      <section class="section front-page">
+        <article class="lead-story">
+          <p class="section-kicker">Main Puzzle</p>
+          <h3>Open a game and you are already playing.</h3>
+          <p class="intro-copy">
+            The whole project stays static and fast on purpose. No loading funnel, no account prompts, and no extra scene changes between choosing a game and actually playing it.
+          </p>
+          <p class="intro-copy">
+            The presentation now follows a newspaper activity-page rhythm: one big headline, boxed notes, compact listings, and a flatter black-and-white page structure instead of glossy cards.
+          </p>
+        </article>
+        <aside class="column-story">
+          <p class="section-kicker">Clue Box</p>
+          <h3>Built for local play.</h3>
+          <p class="intro-copy">Several games are strongest when two people share one keyboard, trade rounds, or mirror the page on separate computers.</p>
+        </aside>
+        <aside class="column-story">
+          <p class="section-kicker">Hint Box</p>
+          <h3>Paper look, same arcade pace.</h3>
+          <p class="intro-copy">The surface changed, but the product shape did not: still instant, still small, still easy to open and play on mobile or desktop.</p>
+        </aside>
+      </section>
+
+      <section class="section" id="games">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Game Grid</p>
+            <h3>Pick a classic</h3>
+          </div>
+          <p class="section-copy">Each box opens a self-contained mini game. Some are turn-based, some are reaction-based, and several are strongest when two people share the same keyboard.</p>
+        </div>
+
+        <div class="game-grid newspaper-grid">
+          <article class="game-card accent-a">
+            <span class="game-tag">2 Players</span>
+            <h4>Tic-Tac-Toe</h4>
+            <p>Quick rounds with instant rematches.</p>
+            <button data-open-game="ticTacToe">Open</button>
+          </article>
+          <article class="game-card accent-b">
+            <span class="game-tag">2 Players</span>
+            <h4>Connect Four</h4>
+            <p>Drop discs and control the center.</p>
+            <button data-open-game="connectFour">Open</button>
+          </article>
+          <article class="game-card accent-c">
+            <span class="game-tag">2 Players</span>
+            <h4>Checkers</h4>
+            <p>Simple diagonal captures and kinging.</p>
+            <button data-open-game="checkers">Open</button>
+          </article>
+          <article class="game-card accent-d">
+            <span class="game-tag">2 Players</span>
+            <h4>Reversi</h4>
+            <p>Flip lines and claim more tiles.</p>
+            <button data-open-game="reversi">Open</button>
+          </article>
+          <article class="game-card accent-e">
+            <span class="game-tag">Solo / Group</span>
+            <h4>Memory Match</h4>
+            <p>Match icon pairs in the fewest turns.</p>
+            <button data-open-game="memory">Open</button>
+          </article>
+          <article class="game-card accent-f">
+            <span class="game-tag">2 Players</span>
+            <h4>Pong Duel</h4>
+            <p>Classic paddle battle on one keyboard.</p>
+            <button data-open-game="pong">Open</button>
+          </article>
+          <article class="game-card accent-g">
+            <span class="game-tag">2 Players</span>
+            <h4>Snake Duel</h4>
+            <p>Race for food and avoid collisions.</p>
+            <button data-open-game="snake">Open</button>
+          </article>
+          <article class="game-card accent-h">
+            <span class="game-tag">Group</span>
+            <h4>Simon</h4>
+            <p>Repeat the pattern as it gets longer.</p>
+            <button data-open-game="simon">Open</button>
+          </article>
+          <article class="game-card accent-i">
+            <span class="game-tag">Word Game</span>
+            <h4>Hangman</h4>
+            <p>Guess the word before the drawing finishes.</p>
+            <button data-open-game="hangman">Open</button>
+          </article>
+          <article class="game-card accent-j">
+            <span class="game-tag">Race</span>
+            <h4>Whack-a-Mole</h4>
+            <p>Hit as many moles as you can in 20 seconds.</p>
+            <button data-open-game="whack">Open</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section classified-strip">
+        <p class="section-kicker">Fast Facts</p>
+        <div class="classified-grid">
+          <p><strong>Quick Play:</strong> No install. Open the page and launch a game.</p>
+          <p><strong>Best For:</strong> Same-keyboard versus rounds, short tournaments, and side-by-side rematches.</p>
+          <p><strong>Format:</strong> Static HTML, CSS, and JavaScript with no build step.</p>
+          <p><strong>Access:</strong> Desktop and mobile browsers both supported.</p>
+        </div>
+      </section>
+
+      <section class="section info-grid briefs-grid">
+        <article class="info-card brief-card">
+          <p class="section-kicker">How It Works</p>
+          <h3>Open a game and play immediately.</h3>
+          <p>No sign-in, no account wall, no extra menus. Pixel Party is intentionally small and direct.</p>
+        </article>
+        <article class="info-card brief-card">
+          <p class="section-kicker">Share It</p>
+          <h3>Easy to mirror on another computer.</h3>
+          <p>Friends can load the same page and launch the same classic at the same time for side-by-side sessions.</p>
+        </article>
+        <article class="info-card brief-card">
+          <p class="section-kicker">Style</p>
+          <h3>Worksheet framing with arcade pacing.</h3>
+          <p>Paper tones, dark outlines, headline typography, and denser boxes reshape the page without changing the quick-play structure underneath.</p>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <dialog class="game-modal" id="gameModal">
+    <div class="modal-header">
+      <div>
+        <p class="section-kicker" id="modalKicker">Classic game</p>
+        <h3 id="modalTitle">Game</h3>
+      </div>
+      <button class="close-button" id="closeModal" aria-label="Close game">Close</button>
+    </div>
+    <p class="modal-copy" id="modalDescription"></p>
+    <div class="modal-body" id="modalBody"></div>
+  </dialog>
+
+  <template id="template-ticTacToe">
+    <section class="game-stage">
+      <div class="game-toolbar">
+        <div class="ttt-toolbar-group">
+          <div class="mode-switch" role="group" aria-label="Tic-Tac-Toe mode">
+            <button class="mode-button active" type="button" data-ttt-mode="human">2 Players</button>
+            <button class="mode-button" type="button" data-ttt-mode="ai">Vs AI</button>
+          </div>
+          <p id="tttStatus">Player X turn</p>
+        </div>
+        <button data-reset="ticTacToe">Reset</button>
+      </div>
+      <div class="ttt-board board-3" id="tttBoard"></div>
+    </section>
+  </template>
+
+  <template id="template-connectFour">
+    <section class="game-stage">
+      <div class="game-toolbar">
+        <p id="c4Status">Red turn</p>
+        <button data-reset="connectFour">Reset</button>
+      </div>
+      <div class="connect-four-board" id="connectFourBoard"></div>
+    </section>
+  </template>
+
+  <template id="template-checkers">
+    <section class="game-stage">
+      <div class="game-toolbar">
+        <div class="ttt-toolbar-group">
+          <div class="mode-switch" role="group" aria-label="Checkers mode">
+            <button class="mode-button active" type="button" data-checkers-mode="human">2 Players</button>
+            <button class="mode-button" type="button" data-checkers-mode="ai">Vs AI</button>
+          </div>
+          <p id="checkersStatus">Red turn</p>
+        </div>
+        <button data-reset="checkers">Reset</button>
+      </div>
+      <div class="checkers-board" id="checkersBoard"></div>
+    </section>
+  </template>
+
+  <template id="template-reversi">
+    <section class="game-stage">
+      <div class="game-toolbar">
+        <p id="reversiStatus">Black turn</p>
+        <button data-reset="reversi">Reset</button>
+      </div>
+      <div class="reversi-board" id="reversiBoard"></div>
+    </section>
+  </template>
+
+  <template id="template-memory">
+    <section class="game-stage">
+      <div class="game-toolbar">
+        <p id="memoryStatus">Turns: 0</p>
+        <button data-reset="memory">Shuffle</button>
+      </div>
+      <div class="memory-board" id="memoryBoard"></div>
+    </section>
+  </template>
+
+  <template id="template-pong">
+    <section class="game-stage">
+      <div class="game-toolbar">
+        <p id="pongStatus">Left: W/S, Right: Arrow Up/Down</p>
+        <button data-reset="pong">Restart</button>
+      </div>
+      <canvas id="pongCanvas" width="640" height="360"></canvas>
+    </section>
+  </template>
+
+  <template id="template-snake">
+    <section class="game-stage">
+      <div class="snake-intro" id="snakeIntro">
+        <p class="section-kicker">Choose A Mode</p>
+        <h4>Pick how Snake Duel should start.</h4>
+        <div class="snake-mode-grid">
+          <button class="snake-mode-card" type="button" data-snake-start="human">
+            <span class="game-tag">2 Players</span>
+            <strong>Snake Duel</strong>
+            <span>Green uses WASD. Orange uses arrow keys. Share one keyboard.</span>
+          </button>
+          <button class="snake-mode-card" type="button" data-snake-start="ai">
+            <span class="game-tag">Vs AI</span>
+            <strong>Snake Duel</strong>
+            <span>Green uses WASD. The orange snake is computer-controlled.</span>
+          </button>
+        </div>
+      </div>
+      <div class="snake-play" id="snakePlay" hidden>
+        <div class="game-toolbar">
+          <div class="ttt-toolbar-group">
+            <p id="snakeModeLabel">Mode: 2 Players</p>
+            <p id="snakeStatus">Green: WASD, Orange: Arrows</p>
+          </div>
+          <button data-reset="snake">Restart</button>
+        </div>
+        <canvas id="snakeCanvas" width="480" height="480"></canvas>
+      </div>
+    </section>
+  </template>
+
+  <template id="template-simon">
+    <section class="game-stage">
+      <div class="game-toolbar">
+        <p id="simonStatus">Press start to watch the pattern.</p>
+        <button data-reset="simon">Start</button>
+      </div>
+      <div class="simon-board">
+        <button class="simon-pad simon-green" data-simon="0"></button>
+        <button class="simon-pad simon-yellow" data-simon="1"></button>
+        <button class="simon-pad simon-red" data-simon="2"></button>
+        <button class="simon-pad simon-blue" data-simon="3"></button>
+      </div>
+    </section>
+  </template>
+
+  <template id="template-hangman">
+    <section class="game-stage">
+      <div class="game-toolbar">
+        <p id="hangmanStatus">Guess a letter.</p>
+        <button data-reset="hangman">New Word</button>
+      </div>
+      <div class="hangman-layout">
+        <div class="hangman-figure" id="hangmanFigure" aria-hidden="true">
+          <div class="hangman-part base"></div>
+          <div class="hangman-part pole"></div>
+          <div class="hangman-part beam"></div>
+          <div class="hangman-part rope"></div>
+          <div class="hangman-part head"></div>
+          <div class="hangman-part body"></div>
+          <div class="hangman-part arm arm-left"></div>
+          <div class="hangman-part arm arm-right"></div>
+          <div class="hangman-part leg leg-left"></div>
+          <div class="hangman-part leg leg-right"></div>
+        </div>
+        <div class="hangman-panel">
+          <p class="word-mask" id="hangmanWord"></p>
+          <p class="guesses" id="hangmanGuesses"></p>
+          <div class="letter-grid" id="hangmanLetters"></div>
+        </div>
+      </div>
+    </section>
+  </template>
+
+  <template id="template-whack">
+    <section class="game-stage">
+      <div class="game-toolbar">
+        <p id="whackStatus">Start a 20 second round.</p>
+        <button data-reset="whack">Start</button>
+      </div>
+      <div class="whack-board" id="whackBoard"></div>
+    </section>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
